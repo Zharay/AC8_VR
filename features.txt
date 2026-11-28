@@ -1,4 +1,4 @@
-AC8-VR_MankTank_v0.3.4 features
+AC8-VR_Zharay_v0.3.6 features
 
 Cockpit HUD layout
 - Resolution independence - layouts should still work and hud elements

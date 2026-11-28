@@ -1,5 +1,10 @@
 # Changelog
 
+## ACE-VR_Zharay_v0.3.6
+- Fixed an issue that would reset position and HUD offsets after a camera change (cutscenes and flight camera type)
+- Moved helper functions used for the camera from `AC8_VR-PlaneCamera.lua` into `AC8_VR-Core.lua`
+- `AC8_VR-AircraftPresets.lua` is now camera aware to help re-apply its offsets correctly
+
 ## AC8-VR_Zharay_v0.3.5
 - Fix for UI and cutscene z-fighting (flicker) by moving the masked OpenXR layer forward by 20mm. Affects hangar menus (aircraft tree/selection), mission briefings, subtitles, and cutscenes (2D and 3D)
 - Added immersive scene presentation settings and camera management. Disables the restrictive cinematic masking on cutscenes and menus while providing savable camera positions for hangar menus.
